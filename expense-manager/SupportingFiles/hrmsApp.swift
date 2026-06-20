@@ -1,6 +1,6 @@
 //
-//  expense_managerApp.swift
-//  expense-manager
+//  hrmsApp.swift
+//  hrms
 //
 //  Created by Alvish on 01/01/26.
 //
@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct expense_managerApp: App {
+struct hrmsApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

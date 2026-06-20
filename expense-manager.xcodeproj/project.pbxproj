@@ -6,8 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		801EA7CDAC80A39F206923F3 /* Pods_expense_manager.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9A28E71A867BD4C415D5269F /* Pods_expense_manager.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		79AA69C6E730E950F8B1A37E /* Pods-expense-manager.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-expense-manager.release.xcconfig"; path = "Target Support Files/Pods-expense-manager/Pods-expense-manager.release.xcconfig"; sourceTree = "<group>"; };
+		9A28E71A867BD4C415D5269F /* Pods_expense_manager.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_expense_manager.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D50BD6852F067C6D003CA561 /* expense-manager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "expense-manager.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6FB6E11C942757B6F8BBACA /* Pods-expense-manager.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-expense-manager.debug.xcconfig"; path = "Target Support Files/Pods-expense-manager/Pods-expense-manager.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,17 +30,28 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				801EA7CDAC80A39F206923F3 /* Pods_expense_manager.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		4BDDF314394D3BDC06A9C892 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9A28E71A867BD4C415D5269F /* Pods_expense_manager.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		D50BD67C2F067C6D003CA561 = {
 			isa = PBXGroup;
 			children = (
 				D50BD6872F067C6D003CA561 /* expense-manager */,
 				D50BD6862F067C6D003CA561 /* Products */,
+				DE4C84F2D12C37F0137C0800 /* Pods */,
+				4BDDF314394D3BDC06A9C892 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -45,6 +63,15 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		DE4C84F2D12C37F0137C0800 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				F6FB6E11C942757B6F8BBACA /* Pods-expense-manager.debug.xcconfig */,
+				79AA69C6E730E950F8B1A37E /* Pods-expense-manager.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -52,9 +79,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = D50BD6932F067C6E003CA561 /* Build configuration list for PBXNativeTarget "expense-manager" */;
 			buildPhases = (
+				FC8E0A61EF0CA7B80CFFE5C8 /* [CP] Check Pods Manifest.lock */,
 				D50BD6812F067C6D003CA561 /* Sources */,
 				D50BD6822F067C6D003CA561 /* Frameworks */,
 				D50BD6832F067C6D003CA561 /* Resources */,
+				0A43084C7F7897C9768A2ACB /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -64,8 +93,6 @@
 				D50BD6872F067C6D003CA561 /* expense-manager */,
 			);
 			name = "expense-manager";
-			packageProductDependencies = (
-			);
 			productName = "expense-manager";
 			productReference = D50BD6852F067C6D003CA561 /* expense-manager.app */;
 			productType = "com.apple.product-type.application";
@@ -113,6 +140,48 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0A43084C7F7897C9768A2ACB /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-expense-manager/Pods-expense-manager-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-expense-manager/Pods-expense-manager-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-expense-manager/Pods-expense-manager-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		FC8E0A61EF0CA7B80CFFE5C8 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-expense-manager-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		D50BD6812F067C6D003CA561 /* Sources */ = {
@@ -246,6 +315,7 @@
 		};
 		D50BD6942F067C6E003CA561 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F6FB6E11C942757B6F8BBACA /* Pods-expense-manager.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -254,6 +324,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"expense-manager/Preview Content\"";
 				DEVELOPMENT_TEAM = JL8H8V364G;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -275,6 +346,7 @@
 		};
 		D50BD6952F067C6E003CA561 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 79AA69C6E730E950F8B1A37E /* Pods-expense-manager.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -283,6 +355,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"expense-manager/Preview Content\"";
 				DEVELOPMENT_TEAM = JL8H8V364G;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;

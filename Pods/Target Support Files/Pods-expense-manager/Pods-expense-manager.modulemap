@@ -1,0 +1,6 @@
+framework module Pods_expense_manager {
+  umbrella header "Pods-expense-manager-umbrella.h"
+
+  export *
+  module * { export * }
+}
